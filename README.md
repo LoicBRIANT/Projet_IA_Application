@@ -51,10 +51,10 @@ jupyter notebook notebooks/Rain_Prediction_Challenge.ipynb
 
 | Modèle | ROC-AUC | Accuracy | F1-Score (Yes) |
 |--------|---------|----------|----------------|
-| Régression Logistique | ~0.86 | ~0.80 | ~0.63 |
-| Arbre de Décision | ~0.85 | ~0.78 | ~0.62 |
-| Forêt Aléatoire | ~0.88 | ~0.83 | ~0.65 |
-| Gradient Boosting | ~0.87 | ~0.85 | ~0.59 |
+| Régression Logistique | ~0.86 | ~0.84 | ~0.61 |
+| Arbre de Décision | ~0.82 | ~0.82 | ~0.57 |
+| Forêt Aléatoire | ~0.88 | ~0.86 | ~0.64 |
+| Gradient Boosting | ~0.89 | ~0.86 | ~0.62 |
 
 > Meilleur modèle : **Gradient Boosting** après tuning d'hyperparamètres.
 

@@ -1,11 +1,5 @@
 # Rain Prediction Challenge
 
-**Laboratoire ETIS — IA et Applications**  
-Proposé par **Souhila Arib**, Enseignante-chercheure en IA  
-Réalisé dans le cadre du cours *IA et Applications*
-
----
-
 ## Contexte
 
 Ce projet s'inscrit dans le cadre du **Rain Prediction Challenge**.  
